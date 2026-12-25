@@ -82,4 +82,4 @@ Buka **Statistik** lewat ikon grafik ToDo. Saat halaman pertama kali memuat data
 
 ## Pengumpulan
 
-Repositori pengumpulan bersifat privat. Dosen dapat membuka laporan setelah mendapat akses. [Repositori Praktikum 6](https://github.com/AkhmadKafiRizal/praktikum-6)
+Repositori pengumpulan bersifat privat. Dosen dapat membuka laporan setelah mendapat akses. [Repositori Praktikum 6](https://github.com/bafanzul/praktikum-6)
